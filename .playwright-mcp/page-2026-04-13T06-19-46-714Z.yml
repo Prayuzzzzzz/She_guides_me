@@ -1,0 +1,60 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - region "Notifications Alt+T"
+  - generic [ref=e4]:
+    - navigation [ref=e7]:
+      - link "sheguidesme" [ref=e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e9]:
+        - img [ref=e10]
+        - textbox "search" [ref=e13] [cursor=pointer]
+        - button "search" [ref=e14]
+      - generic [ref=e15]:
+        - button "language 🇬🇧 EN" [ref=e18]:
+          - img "language" [ref=e19]
+          - generic [ref=e20]:
+            - generic [ref=e21]: 🇬🇧
+            - generic [ref=e22]: EN
+        - button "Profile" [ref=e24]:
+          - img "Profile" [ref=e25]
+    - main [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - link "User" [ref=e34] [cursor=pointer]:
+                - /url: /profile/guide/undefined
+                - img "User" [ref=e35]
+              - paragraph [ref=e36]: Username
+            - generic [ref=e37]:
+              - button "Send Task-Offer" [ref=e38]
+              - button [ref=e39]:
+                - img [ref=e40]
+              - button [ref=e43]:
+                - img [ref=e44]
+              - button [ref=e46]:
+                - img [ref=e47]
+          - paragraph [ref=e53]: No messages yet.
+          - generic [ref=e57]:
+            - textbox "Type a message..." [ref=e58]
+            - generic [ref=e59]:
+              - button "Upload Image" [ref=e60]:
+                - img [ref=e61]
+              - button "Attach File" [ref=e63]:
+                - img [ref=e64]
+              - button [ref=e66]:
+                - img [ref=e67]
+              - button "Send" [disabled] [ref=e70]:
+                - img [ref=e71]
+                - generic [ref=e74]: Send
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - paragraph [ref=e77]: My Chats
+            - generic [ref=e78]:
+              - textbox "Search" [ref=e79]
+              - img [ref=e80]
+            - generic [ref=e83]:
+              - button "All" [ref=e84]
+              - button "Unread" [ref=e85]
+              - button "Interested" [ref=e86]
+          - paragraph [ref=e88]: No chats found

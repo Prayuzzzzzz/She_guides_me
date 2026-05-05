@@ -1,0 +1,138 @@
+- generic [ref=e1]:
+  - alert [ref=e2]
+  - region "Notifications Alt+T"
+  - generic [ref=e1327]:
+    - navigation [ref=e1330]:
+      - link "sheguidesme" [ref=e1331] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e1332]:
+        - img [ref=e1333]
+        - textbox "search" [ref=e1336] [cursor=pointer]
+        - button "search" [ref=e1337]
+      - generic [ref=e1338]:
+        - button "language 🇬🇧 EN" [ref=e1341]:
+          - img "language" [ref=e1342]
+          - generic [ref=e1343]:
+            - generic [ref=e1344]: 🇬🇧
+            - generic [ref=e1345]: EN
+        - button "Profile" [ref=e1347]:
+          - img "Profile" [ref=e1348]
+    - main [ref=e1351]:
+      - generic [ref=e1352]:
+        - generic [ref=e1353]:
+          - generic [ref=e1355]:
+            - generic [ref=e1356]:
+              - link "Ujjwal Neupane" [ref=e1357] [cursor=pointer]:
+                - /url: /profile/guide/3
+                - img "Ujjwal Neupane" [ref=e1358]
+              - paragraph [ref=e1359]: Ujjwal Neupane
+            - generic [ref=e1360]:
+              - button "Send Task-Offer" [ref=e1361]
+              - button [ref=e1362]:
+                - img [ref=e1363]
+              - button [ref=e1366]:
+                - img [ref=e1367]
+              - button [ref=e1369]:
+                - img [ref=e1370]
+          - generic [ref=e1375]:
+            - generic [ref=e1376]:
+              - generic [ref=e1378]: 9 April 2026
+              - generic [ref=e1380]:
+                - paragraph [ref=e1382]: hello
+                - generic [ref=e1383]: 9 April 2026
+            - generic [ref=e1386]:
+              - generic [ref=e1387]:
+                - generic [ref=e1388] [cursor=pointer]:
+                  - paragraph [ref=e1389]: You
+                  - paragraph [ref=e1390]: sadfghjk,l./
+                - paragraph [ref=e1391]: asdfgh
+              - generic [ref=e1392]: 9 April 2026
+            - generic [ref=e1395]:
+              - paragraph [ref=e1397]: xdgvbnm,
+              - generic [ref=e1398]: 9 April 2026
+            - generic [ref=e1401]:
+              - paragraph [ref=e1403]: xdgvbnm,
+              - generic [ref=e1404]: 9 April 2026
+            - generic [ref=e1406]:
+              - link "avatar" [ref=e1407] [cursor=pointer]:
+                - /url: /profile/guide/3
+                - img "avatar" [ref=e1408]
+              - generic [ref=e1409]:
+                - paragraph [ref=e1411]: hi
+                - generic [ref=e1412]: 9 April 2026
+            - generic [ref=e1415]:
+              - paragraph [ref=e1417]: Xxxfd
+              - generic [ref=e1418]: 9 April 2026
+            - generic [ref=e1419]:
+              - generic [ref=e1421]: 10 April 2026
+              - generic [ref=e1423]:
+                - paragraph [ref=e1425]: odkdkd
+                - generic [ref=e1426]: 10 April 2026
+            - generic [ref=e1517]:
+              - generic [ref=e1519]: Today
+              - generic [ref=e1521]:
+                - paragraph [ref=e1523]: Hello from automation
+                - generic [ref=e1524]: 12:01
+          - generic [ref=e1430]:
+            - textbox "Type a message..." [active] [ref=e1431]
+            - generic [ref=e1432]:
+              - button "Upload Image" [ref=e1433]:
+                - img [ref=e1434]
+              - button "Attach File" [ref=e1436]:
+                - img [ref=e1437]
+              - button [ref=e1439]:
+                - img [ref=e1440]
+              - button "Send" [disabled] [ref=e1443]:
+                - img [ref=e1444]
+                - generic [ref=e1447]: Send
+        - generic [ref=e1448]:
+          - generic [ref=e1449]:
+            - paragraph [ref=e1450]: My Chats
+            - generic [ref=e1451]:
+              - textbox "Search" [ref=e1452]
+              - img [ref=e1453]
+            - generic [ref=e1456]:
+              - button "All" [ref=e1457]
+              - button "Unread" [ref=e1458]
+              - button "Interested" [ref=e1459]
+          - generic [ref=e1460]:
+            - generic [ref=e1461] [cursor=pointer]:
+              - generic [ref=e1462]:
+                - img "Ujjwal Neupane" [ref=e1463]
+                - generic [ref=e1464]:
+                  - paragraph [ref=e1465]: Ujjwal Neupane
+                  - paragraph [ref=e1466]: Tap to open chat
+              - generic [ref=e1467]:
+                - generic [ref=e1468]: 12:28
+                - button [ref=e1470]:
+                  - img [ref=e1471]
+            - generic [ref=e1475] [cursor=pointer]:
+              - generic [ref=e1476]:
+                - img "Sanjana sharma" [ref=e1477]
+                - generic [ref=e1478]:
+                  - paragraph [ref=e1479]: Sanjana sharma
+                  - paragraph [ref=e1480]: Tap to open chat
+              - generic [ref=e1481]:
+                - generic [ref=e1482]: 12:44
+                - button [ref=e1484]:
+                  - img [ref=e1485]
+            - generic [ref=e1489] [cursor=pointer]:
+              - generic [ref=e1490]:
+                - img "Pravin basnet" [ref=e1491]
+                - generic [ref=e1492]:
+                  - paragraph [ref=e1493]: Pravin basnet
+                  - paragraph [ref=e1494]: Tap to open chat
+              - generic [ref=e1495]:
+                - generic [ref=e1496]: 13:18
+                - button [ref=e1498]:
+                  - img [ref=e1499]
+            - generic [ref=e1503] [cursor=pointer]:
+              - generic [ref=e1504]:
+                - img "Ram Krishna" [ref=e1505]
+                - generic [ref=e1506]:
+                  - paragraph [ref=e1507]: Ram Krishna
+                  - paragraph [ref=e1508]: Tap to open chat
+              - generic [ref=e1509]:
+                - generic [ref=e1510]: 14:17
+                - button [ref=e1512]:
+                  - img [ref=e1513]

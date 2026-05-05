@@ -1,0 +1,21 @@
+[     424ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[     431ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[     480ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[     481ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[     496ms] [WARNING] Geolocation permission has been blocked as the user has dismissed the permission prompt several times. This can be reset in Page Info which can be accessed by clicking the tune icon next to the URL. See https://www.chromestatus.com/feature/6443143280984064 for more information. @ https://sheguidesme.com/:0
+[     497ms] [ERROR] Geolocation error GeolocationPositionError @ https://sheguidesme.com/_next/static/chunks/160h5dog4nx0y.js:1
+[     685ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[     687ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[     728ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/favicon2.ico:0
+[     738ms] [LOG] WebSocket connected @ https://sheguidesme.com/_next/static/chunks/03yq4-tc0yq8i.js:0
+[     784ms] [LOG] Received: {type: connection_success, group_id: 1816f8a8-37df-4a68-b54d-1557ec9715b2, group_name: personal_9_9, sender_name: Sanjana sharma, sender_avatar: sheguidesme.com/media/avatar/avatar_4DOE0in.jpg} @ https://sheguidesme.com/_next/static/chunks/03yq4-tc0yq8i.js:0
+[     845ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/icon-192.png:0
+[     954ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[     955ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   11032ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   11033ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   11130ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   11280ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   11286ms] [LOG] 🔌 WebSocket disconnected @ https://sheguidesme.com/_next/static/chunks/03yq4-tc0yq8i.js:0
+[  410645ms] [LOG] Sending message payload: {type: chat_message, content: Hello from MCP} @ https://sheguidesme.com/_next/static/chunks/0w52r-38b_7_b.js:2
+[  412717ms] [LOG] ws connected data {type: chat_message, id: 102, urgency_display: Normal, receiver_name: Ujjwal Neupane, receiver_profile_id: 3} @ https://sheguidesme.com/_next/static/chunks/0w52r-38b_7_b.js:2

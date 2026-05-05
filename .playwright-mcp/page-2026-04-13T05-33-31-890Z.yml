@@ -1,0 +1,192 @@
+- generic [ref=e1]:
+  - alert [ref=e2]
+  - region "Notifications Alt+T"
+  - main [ref=e3]:
+    - region "Notifications Alt+T"
+    - generic [ref=e4]:
+      - navigation [ref=e6]:
+        - link "sheguidesme" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e8]:
+          - img [ref=e9]
+          - textbox "search" [ref=e12] [cursor=pointer]
+          - button "search" [ref=e13]
+        - generic [ref=e14]:
+          - button "language 🇬🇧 EN" [ref=e17]:
+            - img "language" [ref=e18]
+            - generic [ref=e19]:
+              - generic [ref=e20]: 🇬🇧
+              - generic [ref=e21]: EN
+          - button "Login" [active] [ref=e22]
+      - generic [ref=e181]:
+        - button [ref=e182]:
+          - img [ref=e183]
+        - generic [ref=e186]:
+          - heading "Login" [level=2] [ref=e187]
+          - paragraph [ref=e188]: Enter your details below to login
+          - generic [ref=e189]:
+            - text: Email or Phone Number
+            - textbox "Email or Phone Number" [ref=e190]
+            - text: Password
+            - generic [ref=e191]:
+              - textbox "************" [ref=e192]
+              - button "Show password" [ref=e193]:
+                - img [ref=e194]
+            - button "Login" [ref=e199]
+            - generic [ref=e200]:
+              - paragraph [ref=e201]:
+                - text: Don't have an account?
+                - link "Sign up" [ref=e202] [cursor=pointer]:
+                  - /url: /
+              - button "Forgot your password?" [ref=e203] [cursor=pointer]
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - img "Background" [ref=e25]
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - heading "Sell Your Service Anytime Any Where" [level=1] [ref=e28]
+            - paragraph [ref=e29]: Creating Your Profile Connect with Customers & Service Providers Then Enjoy a Seamless Service-Experiences.
+            - paragraph [ref=e30]: Advertise- Broadcasting Channel(ABC) for Offering Business Opportunities
+          - generic [ref=e31]:
+            - heading "Create profile for" [level=3] [ref=e32]
+            - generic [ref=e33]:
+              - generic [ref=e34]: Full Name
+              - textbox "e.g. Sanjana Sharma" [ref=e35]
+              - generic [ref=e36]: Email
+              - textbox "Email or Phone Number" [ref=e37]
+              - generic [ref=e38]: Create Password
+              - generic [ref=e39]:
+                - textbox [ref=e40]
+                - button [ref=e41]:
+                  - img [ref=e42]
+              - button "Register for Free" [ref=e47]
+            - paragraph [ref=e48]:
+              - text: By Clicking on 'Register for free', you confirm that you accept
+              - generic [ref=e49]: Terms of Use
+              - text: and
+              - generic [ref=e50]: Privacy Policy
+              - text: .
+      - generic [ref=e53]:
+        - generic [ref=e55]:
+          - button "Our Services among the Profiles" [ref=e56]
+          - button "About Home Page" [ref=e57]
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - heading "Charity houses, Dormitory and Accommodations" [level=2] [ref=e62]
+            - generic [ref=e63]:
+              - generic [ref=e64]: 🛕🏨 Inn for all kind of religious pilgrims (धर्मशाला)
+              - generic [ref=e65]: 🧘‍♀️🏨 Dormitory – Inn for Brama-Kumari devotee (धर्मशाला)
+              - generic [ref=e66]: ☸️🏨 Dormitory – Inn for Buddhist Devotee (धर्मशाला)
+              - generic [ref=e67]: ✝️🏨 Dormitory – Inn for Christian Bible devotee (धर्मशाला)
+              - generic [ref=e68]: ☪️🏨 Dormitory – Inn for Islam Devotee (धर्मशाला)
+              - generic [ref=e69]: 🕉️🏨 Dormitory – Inn for Jain Devotee (धर्मशाला)
+              - generic [ref=e70]: 🔱🏨 Dormitory – Inn for Mahadev Shiv Ji devotee (धर्मशाला)
+              - generic [ref=e71]: 🌿🏨 Dormitory – Inn for Nepali Kirat Mundhum Devotee (धर्मशाला)
+              - generic [ref=e72]: 🪯🏨 Dormitory – Inn for Sikh Devotee (धर्मशाला)
+              - generic [ref=e73]: 🏹🏨 Dormitory – Inn for Shree Ram and Hanuman (धर्मशाला)
+              - generic [ref=e74]: 🐘🏨 Dormitory – Inn for Sri Ganesh Devotee
+              - generic [ref=e75]: 🦚🏨 Dormitory – Inn for Sri Krishna Devotee (धर्मशाला)
+              - generic [ref=e76]: 🤝🏨 Dormitory – Inn non-religious charitable house for minimum fee (धर्मशाला)
+          - generic [ref=e77]:
+            - heading "ACCOUNTING & BUSINESS" [level=2] [ref=e78]
+            - generic [ref=e79]:
+              - generic [ref=e80]: 🟦📊 Accounting & Report Service
+              - generic [ref=e81]: 🟦⚖️ Commercial Law Advisor
+              - generic [ref=e82]: 🟦⚖️ Corporate dispute settlement lawyer service
+              - generic [ref=e83]: 🟦⚖️ Tax Law Advisor
+              - generic [ref=e84]: 🟦💼 Business Outlet and Service Charge
+          - generic [ref=e85]:
+            - heading "🌾 AGRICULTURE & LAND/ Real Estate Business" [level=2] [ref=e86]
+            - generic [ref=e87]:
+              - generic [ref=e88]: 🟩🌾 Agricultural Engineering Service
+              - generic [ref=e89]: 🟩🌱 Agriculture Land Lease for Long-term
+              - generic [ref=e90]: 🟩🌿 Nursery and Plantation
+              - generic [ref=e91]: 🟩🥦 Organic Agro Product and Fresh Vegetable Supply
+          - generic [ref=e92]:
+            - heading "🚧 CONSTRUCTION & HEAVY EQUIPMENT" [level=2] [ref=e93]
+            - generic [ref=e94]:
+              - generic [ref=e95]: 🟧🚜 Bulldozer equipment sales or rent
+              - generic [ref=e96]: 🟧🏗️ Batching Plant equipment sales or rent
+              - generic [ref=e97]: 🟧🚧 Asphalt Paver on rent or sale
+              - generic [ref=e98]: 🟧🚛 Dump Truck / Tipper on rent or sale
+              - generic [ref=e99]: 🟧🏗️ Crane on rent or sale
+              - generic [ref=e100]: 🟧🚧 Road Roller / Compactor
+              - generic [ref=e101]: 🟧🏗️ Tower Crane equipment sale or rent
+          - generic [ref=e102]:
+            - heading "🏠 HOME SERVICES" [level=2] [ref=e103]
+            - generic [ref=e104]:
+              - generic [ref=e105]: 🟨🏠 House Cleaner
+              - generic [ref=e106]: 🟨🧹 House cleaning and dish washing
+              - generic [ref=e107]: 🟨🎨 House Painting & Decorating Service
+              - generic [ref=e108]: 🟨🔧 Plumbing and Water Fitting
+              - generic [ref=e109]: 🟨💡 Electrician Wiring and Lighting
+              - generic [ref=e110]: 🟨🚿 Bathroom Remodeling
+              - generic [ref=e111]: 🟨🛠️ Handyman
+              - generic [ref=e112]: 🟨🪟 Window & Door Installation
+          - generic [ref=e113]:
+            - heading "👶 PERSONAL CARE & HEALTH" [level=2] [ref=e114]
+            - generic [ref=e115]:
+              - generic [ref=e116]: 🟥👶 Baby Sitting-care Taker
+              - generic [ref=e117]: 🟥👨‍⚕️ Doctor at home
+              - generic [ref=e118]: 🟥💉 Human vaccine and nursing service at home
+              - generic [ref=e119]: 🟥🧠 Psychiatric counselling service at home
+              - generic [ref=e120]: 🟥💆 Massage & Spa Service at home
+              - generic [ref=e121]: 🟥👴 Senior Citizen Care Taker
+          - generic [ref=e122]:
+            - heading "🎓 EDUCATION & TRAINING" [level=2] [ref=e123]
+            - generic [ref=e124]:
+              - generic [ref=e125]: 🟪📚 Home Tutor for Mathematics
+              - generic [ref=e126]: 🟪🔬 Home Tutor for Science
+              - generic [ref=e127]: 🟪🎤 Singing Teacher at home
+              - generic [ref=e128]: 🟪🎸 Guitar Teacher at home
+              - generic [ref=e129]: 🟪🎹 Keyboard-Piano Teacher
+              - generic [ref=e130]: 🟪🎨 Drawing & Art tutor
+              - generic [ref=e131]: 🟪💻 Video Editing and Graphic Designer Teacher
+          - generic [ref=e132]:
+            - heading "🚗 TRANSPORT & VEHICLES" [level=2] [ref=e133]
+            - generic [ref=e134]:
+              - generic [ref=e135]: 🟫🚗 Car-jeep service with driver
+              - generic [ref=e136]: 🟫🚌 Bus coach on rent and hiring
+              - generic [ref=e137]: 🟫🚛 Tow Truck on rent or sale
+              - generic [ref=e138]: 🟫🚚 Domestic Cargo and Transportation
+              - generic [ref=e139]: 🟫🚁 Helicopter hiring
+          - generic [ref=e140]:
+            - heading "🍔 FOOD & CATERING" [level=2] [ref=e141]
+            - generic [ref=e142]:
+              - generic [ref=e143]: 🟧🍽️ Food, party cafeteria and catering
+              - generic [ref=e144]: 🟧🥐 Breakfast packet supply at home
+              - generic [ref=e145]: 🟧🍛 Meal Lunch/Dinner supply at home
+          - generic [ref=e146]:
+            - heading "🏨 RENT, STAY & PROPERTY" [level=2] [ref=e147]
+            - generic [ref=e148]:
+              - generic [ref=e149]: 🟦🏠 Home on rent
+              - generic [ref=e150]: 🟦🏢 Room & Flat on rent
+              - generic [ref=e151]: 🟦🏨 Hotel Reservation and Guide Service
+              - generic [ref=e152]: 🟦🛕 Pilgrims Rest House (Dharamshala)
+              - generic [ref=e153]: 🟦🏡 Home Stay and Service Charge
+              - generic [ref=e154]: 🟦🏡 House Sale
+              - generic [ref=e155]: 🟦🏡 Land sale
+              - generic [ref=e156]: 🟦🏡 Flat sale
+          - generic [ref=e157]:
+            - heading "💻 TECH & REPAIR" [level=2] [ref=e158]
+            - generic [ref=e159]:
+              - generic [ref=e160]: ⬛💻 Computer-Laptop repair service
+              - generic [ref=e161]: ⬛📱 Mobile repair service
+              - generic [ref=e162]: ⬛📺 Television and LED repair
+              - generic [ref=e163]: ⬛🖨️ Printer repair
+              - generic [ref=e164]: ⬛🔧 Electronic Repairs
+          - generic [ref=e165]:
+            - heading "🎉 EVENTS & SOCIAL" [level=2] [ref=e166]
+            - generic [ref=e167]:
+              - generic [ref=e168]: 🟪🎉 Event Manager and Logistic Mgt
+              - generic [ref=e169]: 🟪💒 Wedding car & bus hire and decoration
+              - generic [ref=e170]: 🟪💄 Wedding bride beautician
+              - generic [ref=e171]: 🟪🎤 Public Speaking training
+          - generic [ref=e172]:
+            - heading "🧘 LIFESTYLE & HOBBIES" [level=2] [ref=e173]
+            - generic [ref=e174]:
+              - generic [ref=e175]: 🟩🧘 Yoga and Meditation Centre
+              - generic [ref=e176]: 🟩⚽ Sport Club and Playing
+              - generic [ref=e177]: 🟩🎭 Drama, theatre and Acting Training
+              - generic [ref=e178]: 🟩🌍 Travelers and Tourist
+              - generic [ref=e179]: 🟩🎶 Music & Instrument Teachers

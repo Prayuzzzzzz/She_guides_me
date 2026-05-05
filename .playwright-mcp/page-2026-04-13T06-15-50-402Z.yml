@@ -1,0 +1,23 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - region "Notifications Alt+T"
+  - button "Subscribe to notifications" [ref=e3] [cursor=pointer]:
+    - img [ref=e4]
+  - generic [ref=e8]:
+    - navigation [ref=e11]:
+      - link "sheguidesme" [ref=e12] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e13]:
+        - img [ref=e14]
+        - textbox "search" [ref=e17] [cursor=pointer]
+        - button "search" [ref=e18]
+      - generic [ref=e19]:
+        - button "language 🇬🇧 EN" [ref=e22]:
+          - img "language" [ref=e23]
+          - generic [ref=e24]:
+            - generic [ref=e25]: 🇬🇧
+            - generic [ref=e26]: EN
+        - button "Profile" [ref=e28]:
+          - img "Profile" [ref=e29]
+    - main [ref=e32]:
+      - paragraph [ref=e36]: Loading profiles...

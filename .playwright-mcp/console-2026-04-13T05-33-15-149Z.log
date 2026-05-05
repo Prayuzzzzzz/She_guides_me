@@ -1,0 +1,38 @@
+[     957ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sheguidesme.com/:0
+[    2345ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/favicon2.ico:0
+[    2384ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/icon-192.png:0
+[   15765ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sheguidesme.com/:0
+[   35222ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   35224ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   35267ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   35269ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   35364ms] [ERROR] Geolocation error GeolocationPositionError @ https://sheguidesme.com/_next/static/chunks/160h5dog4nx0y.js:1
+[   35433ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   35438ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   35444ms] [LOG] profiles [] @ https://sheguidesme.com/_next/static/chunks/0r1oyrmlcuk2f.js:0
+[   35482ms] [WARNING] WebSocket connection to 'wss://sheguidesme.com/ws/chat/9/?token=4a88b62fcfde626907383ac9626b417d5617c2f0' failed: WebSocket is closed before the connection is established. @ https://sheguidesme.com/_next/static/chunks/03yq4-tc0yq8i.js:0
+[   35492ms] [LOG] profiles [] @ https://sheguidesme.com/_next/static/chunks/0r1oyrmlcuk2f.js:0
+[   35508ms] [ERROR] WebSocket error: Event @ https://sheguidesme.com/_next/static/chunks/03yq4-tc0yq8i.js:0
+[   35509ms] [LOG] 🔌 WebSocket disconnected @ https://sheguidesme.com/_next/static/chunks/03yq4-tc0yq8i.js:0
+[   35512ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   35513ms] [LOG] all profileData undefined @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   36004ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   36007ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   36234ms] [LOG] profiles [] @ https://sheguidesme.com/_next/static/chunks/0r1oyrmlcuk2f.js:0
+[   36558ms] [LOG] profiles [Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://sheguidesme.com/_next/static/chunks/0r1oyrmlcuk2f.js:0
+[   36677ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/2/language/:0
+[   36694ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/3/language/:0
+[   36698ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/6/language/:0
+[   36701ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/4/language/:0
+[   36701ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/5/language/:0
+[   36702ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/1/language/:0
+[   36702ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/7/language/:0
+[   36705ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/8/language/:0
+[   36708ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/api/v1/profiles/9/language/:0
+[   73068ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   73069ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   83738ms] [LOG] all profileData {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:2
+[   83741ms] [LOG] dada self {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:0
+[   83742ms] [LOG] dada self https://sheguidesme.com/media/avatar/avatar_4DOE0in.jpg @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:0
+[   83754ms] [LOG] dada self {data: Object} @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:0
+[   83754ms] [LOG] dada self https://sheguidesme.com/media/avatar/avatar_4DOE0in.jpg @ https://sheguidesme.com/_next/static/chunks/0nmw6g~msqnko.js:0

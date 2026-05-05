@@ -1,0 +1,5 @@
+[    1363ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/favicon2.ico:0
+[    1428ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://sheguidesme.com/icon-192.png:0
+[    2101ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sheguidesme.com/:0
+[   10352ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sheguidesme.com/:0
+[   36869ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://sheguidesme.com/api/v1/auth/login/:0
